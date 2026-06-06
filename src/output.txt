@@ -1,0 +1,27 @@
+What is the pets name?
+What is the pets age?
+What is the pets Type?
+What is the Pets Owner name?
+What is the pets name?
+What is the pets age?
+What is the pets Type?
+What is the Pets Owner name?
+What is the pets name?
+What is the pets age?
+What is the pets Type?
+What is the Pets Owner name?
+Pet 1
+Pet Name: Ocean
+Type:fat cat
+Age:1
+Owners Name: Sky Gunn
+Pet 2
+Pet Name:Ocean
+Type:fat cat
+Age:1
+Owners Name: Sky Gunn
+Pet 3
+Pet Name:Ocean
+Type:fat cat
+Age:1
+Owners Name: Sky Gunn
